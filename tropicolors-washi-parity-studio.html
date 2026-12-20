@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tropicolors × Washi Parity Studio — WCAG 2.2 AAA &amp; Meadow Brushes</title>
+<style>
+  :root {
+    --bg-app: #121212;
+    --bg-panel: #18181B;
+    --border: #2E3038;
+    --fg-main: #F4F1EA;
+    --fg-muted: #B6B9C4;
+    --accent: #F2C94C;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    background: var(--bg-app);
+    color: var(--fg-main);
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    min-height: 100vh;
+  }
+  aside {
+    background: var(--bg-panel);
+    border-right: 1px solid var(--border);
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    overflow-y: auto;
+    max-height: 100vh;
+  }
+  h1 {
+    font-size: 16px;
+    margin: 0 0 4px 0;
+    letter-spacing: 0.01em;
+  }
+  .sub {
+    font-size: 12px;
+    color: var(--fg-muted);
+    margin: 0;
+    line-height: 1.4;
+  }
+  .section {
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 10px 11px;
+    background: #121318;
+  }
+  .section-title {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--accent);
+    margin: 0 0 8px 0;
+  }
+  .row {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  button, select {
+    background: #1E2028;
+    color: var(--fg-main);
+    border: 1px solid #3A3D47;
+    border-radius: 6px;
+    padding: 6px 9px;
+    font-size: 12px;
+    cursor: pointer;
+  }
+  button:hover, select:hover {
+    border-color: var(--accent);
+  }
+  button.active {
+    background: var(--accent);
+    color: #0B0D12;
+    border-color: var(--accent);
+    font-weight: 700;
+  }
+  .palette-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+  .swatch-btn {
+    display: grid;
+    grid-template-columns: 22px 1fr auto;
+    align-items: center;
+    gap: 8px;
+    text-align: left;
+    padding: 6px 8px;
+    width: 100%;
+  }
+  .swatch-chip {
+    width: 22px;
+    height: 22px;
+    border-radius: 4px;
+    border: 1px solid rgba(255,255,255,0.35);
+    display: inline-block;
+  }
+  .swatch-meta {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.25;
+  }
+  .swatch-label {
+    font-size: 12px;
+    font-weight: 600;
+  }
+  .swatch-sub {
+    font-size: 10px;
+    opacity: 0.8;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .swatch-btn.active .swatch-sub {
+    opacity: 0.9;
+  }
+  .badge {
+    font-size: 10px;
+    font-weight: 700;
+    padding: 2px 5px;
+    border-radius: 4px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    border: 1px solid currentColor;
+    white-space: nowrap;
+  }
+  .badge-pass {
+    background: #0F2E1E;
+    color: #9FF2C1;
+  }
+  .badge-fail {
+    background: #351518;
+    color: #FFB4BA;
+  }
+  label.slider-label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    color: var(--fg-muted);
+    margin: 6px 0 2px;
+  }
+  input[type="range"] {
+    width: 100%;
+    accent-color: var(--accent);
+  }
+  main {
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
+    gap: 12px;
+    min-width: 0;
+  }
+  .topbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    background: var(--bg-panel);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 10px 12px;
+    font-size: 12px;
+  }
+  .canvas-frame {
+    position: relative;
+    flex: 1;
+    min-height: 480px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+    background: #FAF8F5;
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    touch-action: none;
+    cursor: crosshair;
+  }
+  .audit-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .audit-table th, .audit-table td {
+    padding: 4px 5px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+  }
+  .receipt-box {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 10px;
+    word-break: break-all;
+    color: var(--fg-muted);
+    background: #0B0D12;
+    padding: 6px;
+    border-radius: 4px;
+    border: 1px solid var(--border);
+    margin-top: 6px;
+  }
+</style>
+</head>
+<body>
+<aside>
+  <div>
+    <h1>Tropicolors × Washi Parity Studio</h1>
+    <p class="sub">
+      Unlabeled BIC Kids Tropicolors 2 guesstimate hexes audited live with
+      <code>src/contrast_audit.py</code> 3×3 LMS matrices on textured Washi paper.
+    </p>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Paper Ground &amp; Audio</div>
+    <div class="row" id="ground-buttons">
+      <button type="button" data-ground="daylight" class="active">Washi Daylight</button>
+      <button type="button" data-ground="nocturnal">Nocturnal</button>
+      <button type="button" data-ground="monochrome">Monochrome</button>
+    </div>
+    <div class="row" style="margin-top:8px;">
+      <button type="button" id="audio-toggle">Sound: Muted (Yo Pentatonic)</button>
+      <button type="button" id="view-profile-btn">View: CIE</button>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Complex Brush Engine</div>
+    <div class="row" id="brush-buttons">
+      <button type="button" data-brush="shodo" class="active">Shodō Kasure</button>
+      <button type="button" data-brush="honeycomb">Honeycomb</button>
+      <button type="button" data-brush="mandala">Mandala Ripple</button>
+      <button type="button" data-brush="spiral">Meadow Spiral</button>
+      <button type="button" data-brush="saddle">Hyperbolic Saddle</button>
+    </div>
+    <label class="slider-label">
+      <span>Base Size / Radius</span><span id="size-val">14 px</span>
+    </label>
+    <input type="range" id="brush-size" min="4" max="32" value="14" />
+    <label class="slider-label">
+      <span>Wax Pressure / Opacity</span><span id="pressure-val">0.92</span>
+    </label>
+    <input type="range" id="brush-pressure" min="0.25" max="1" step="0.01" value="0.92" />
+  </div>
+
+  <div class="section">
+    <div class="section-title">12 Tropicolors Slots (AAA Flagged)</div>
+    <div class="palette-grid" id="palette-grid"></div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">4-Profile LMS Contrast Readout</div>
+    <table class="audit-table" id="audit-table">
+      <thead>
+        <tr><th>Profile</th><th>FG</th><th>Ratio</th><th>AAA</th></tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <div class="row" style="margin-top:8px;">
+      <button type="button" id="clear-btn">Clear Washi</button>
+      <button type="button" id="export-btn">Export SHA-256 JSONL</button>
+    </div>
+    <div class="receipt-box" id="receipt-box">SHA-256 receipt: ready</div>
+  </div>
+</aside>
+
+<main>
+  <div class="topbar">
+    <span id="active-readout"><strong>Slot 13</strong> · Black (<code>#222326</code>) · <code>unlisted_assortment</code></span>
+    <span id="parity-banner">Min 4-profile contrast: --</span>
+  </div>
+  <div class="canvas-frame" id="canvas-frame">
+    <canvas id="washi-canvas"></canvas>
+  </div>
+</main>
+
+<script>
+const GROUNDS = {
+  daylight:   { name: "Washi Daylight", hex: "#FAF8F5", fiber: "rgba(145,126,98,0.09)", dark: false },
+  nocturnal:  { name: "Nocturnal",      hex: "#0B0D12", fiber: "rgba(242,201,76,0.06)", dark: true  },
+  monochrome: { name: "Monochrome",     hex: "#121212", fiber: "rgba(255,255,255,0.05)", dark: true }
+};
+
+// Guesstimate hex values from glossy notebook photos; BIC ships unnamed assortment.
+const PENCILS = [
+  { slot: 1,  label: "red (crop)",          stamp: null,    hex: "#C9382E" },
+  { slot: 2,  label: "orange?",             stamp: "46093", hex: "#D95B26" },
+  { slot: 3,  label: "yellow",              stamp: "56093", hex: "#E8B923" },
+  { slot: 4,  label: "green (light)",       stamp: "D6078", hex: "#1E7A3A" },
+  { slot: 5,  label: "green (dark)",        stamp: "26093", hex: "#104735" },
+  { slot: 6,  label: "blue (light)",        stamp: "D6086", hex: "#1A7EC2" },
+  { slot: 7,  label: "blue (dark)",         stamp: "D6086", hex: "#273C8C" },
+  { slot: 8,  label: "Indigo ?",            stamp: "D6091", hex: "#4D358A" },
+  { slot: 9,  label: "lavender purplish?",  stamp: "56091", hex: "#D98BA1" },
+  { slot: 10, label: "pink",                stamp: "66093", hex: "#D65A8E" },
+  { slot: 12, label: "Brown",               stamp: "56090", hex: "#593A2B" },
+  { slot: 13, label: "Black",               stamp: "86097", hex: "#222326" }
+];
+
+// Exact 3x3 matrices from Borealiscodes/accessible-provenance-emblem src/contrast_audit.py
+const PROFILES = [
+  {
+    key: "CIE",
+    name: "CIE Trichromatic",
+    mat: [
+      [1.00000, 0.00000, 0.00000],
+      [0.00000, 1.00000, 0.00000],
+      [0.00000, 0.00000, 1.00000]
+    ]
+  },
+  {
+    key: "Protan",
+    name: "Protanopic (L)",
+    mat: [
+      [0.152286, 1.052583, -0.204868],
+      [0.114503, 0.786281,  0.099216],
+      [-0.003882, -0.048116, 1.051998]
+    ]
+  },
+  {
+    key: "Deutan",
+    name: "Deuteranopic (M)",
+    mat: [
+      [0.367322, 0.860646, -0.227968],
+      [0.280085, 0.672501,  0.047413],
+      [-0.011820, 0.042940, 0.968881]
+    ]
+  },
+  {
+    key: "Tritan",
+    name: "Tritanopic (S)",
+    mat: [
+      [1.255528, -0.076749, -0.178779],
+      [-0.078411, 0.930809,  0.147602],
+      [0.004733,  0.691367,  0.303900]
+    ]
+  }
+];
+
+// Yo pentatonic scale (D4, E4, G4, A4, B4, D5, E5, G5, A5, B5, D6, E6)
+const YO_SCALE_HZ = [293.66, 329.63, 392.00, 440.00, 493.88, 587.33, 659.25, 783.99, 880.00, 987.77, 1174.66, 1318.51];
+
+function hexToRgb(hex) {
+  const h = hex.replace("#", "");
+  return [parseInt(h.slice(0, 2), 16), parseInt(h.slice(2, 4), 16), parseInt(h.slice(4, 6), 16)];
+}
+function rgbToHex(rgb) {
+  return "#" + rgb.map(v => Math.max(0, Math.min(255, Math.round(v))).toString(16).padStart(2, "0")).join("").toUpperCase();
+}
+function srgbToLin(c8) {
+  const c = c8 / 255;
+  return c <= 0.04045 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4);
+}
+function linToSrgb(cl) {
+  const c = Math.max(0, Math.min(1, cl));
+  const s = c <= 0.0031308 ? 12.92 * c : 1.055 * Math.pow(c, 1 / 2.4) - 0.055;
+  return Math.round(s * 255);
+}
+function relLum(rgb) {
+  return 0.2126 * srgbToLin(rgb[0]) + 0.7152 * srgbToLin(rgb[1]) + 0.0722 * srgbToLin(rgb[2]);
+}
+function contrastRatio(fg, bg) {
+  const l1 = relLum(fg), l2 = relLum(bg);
+  return (Math.max(l1, l2) + 0.05) / (Math.min(l1, l2) + 0.05);
+}
+function projectRgb(rgb, profileObj) {
+  const m = profileObj.mat;
+  const r = srgbToLin(rgb[0]), g = srgbToLin(rgb[1]), b = srgbToLin(rgb[2]);
+  return [
+    linToSrgb(m[0][0] * r + m[0][1] * g + m[0][2] * b),
+    linToSrgb(m[1][0] * r + m[1][1] * g + m[1][2] * b),
+    linToSrgb(m[2][0] * r + m[2][1] * g + m[2][2] * b)
+  ];
+}
+function auditPencil(pencilHex, bgHex) {
+  const fg = hexToRgb(pencilHex), bg = hexToRgb(bgHex);
+  const results = PROFILES.map(p => {
+    const pfg = projectRgb(fg, p);
+    const pbg = projectRgb(bg, p);
+    const ratio = Math.round(contrastRatio(pfg, pbg) * 100) / 100;
+    return { key: p.key, name: p.name, fgHex: rgbToHex(pfg), ratio, passAAA: ratio >= 7.0 };
+  });
+  const minRatio = Math.min(...results.map(r => r.ratio));
+  return { results, minRatio, passAll: minRatio >= 7.0 };
+}
+
+let state = {
+  groundKey: "daylight",
+  selectedIdx: 11, // Slot 13 Black
+  brush: "shodo",
+  size: 14,
+  pressure: 0.92,
+  soundOn: false,
+  viewProfileIdx: 0,
+  strokeLog: []
+};
+
+let audioCtx = null;
+function playPentatonicChime(idx, passAll) {
+  if (!state.soundOn) return;
+  if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+  if (audioCtx.state === "suspended") audioCtx.resume();
+  const now = audioCtx.currentTime;
+  const f = YO_SCALE_HZ[idx % YO_SCALE_HZ.length];
+
+  // Primary Koto-like plucked harmonic
+  const osc = audioCtx.createOscillator();
+  const gain = audioCtx.createGain();
+  osc.type = passAll ? "triangle" : "sine";
+  osc.frequency.setValueAtTime(f, now);
+  gain.gain.setValueAtTime(0.0001, now);
+  gain.gain.exponentialRampToValueAtTime(0.16, now + 0.012);
+  gain.gain.exponentialRampToValueAtTime(0.0001, now + (passAll ? 1.05 : 0.65));
+  osc.connect(gain);
+  gain.connect(audioCtx.destination);
+  osc.start(now);
+  osc.stop(now + 1.1);
+
+  // Subtle fifth shimmer when AAA-compliant; muted low pulse when non-AAA
+  const over = audioCtx.createOscillator();
+  const og = audioCtx.createGain();
+  over.type = "sine";
+  over.frequency.setValueAtTime(passAll ? f * 1.5 : f * 0.5, now + 0.03);
+  og.gain.setValueAtTime(0.0001, now + 0.03);
+  og.gain.exponentialRampToValueAtTime(0.055, now + 0.05);
+  og.gain.exponentialRampToValueAtTime(0.0001, now + 0.75);
+  over.connect(og);
+  og.connect(audioCtx.destination);
+  over.start(now + 0.03);
+  over.stop(now + 0.8);
+}
+
+// Deterministic PRNG for Washi fibers (Mulberry32)
+function mulberry32(seed) {
+  return function() {
+    let t = seed += 0x6D2B79F5;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+const canvas = document.getElementById("washi-canvas");
+const ctx = canvas.getContext("2d");
+const frame = document.getElementById("canvas-frame");
+
+function drawWashiBackground() {
+  const g = GROUNDS[state.groundKey];
+  const prof = PROFILES[state.viewProfileIdx];
+  const simBg = rgbToHex(projectRgb(hexToRgb(g.hex), prof));
+  ctx.save();
+  ctx.fillStyle = simBg;
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+  // Deterministic handmade Washi paper kozo fibers + faint ruling
+  const rand = mulberry32(20261220);
+  ctx.strokeStyle = g.fiber;
+  ctx.lineWidth = 1;
+  for (let y = 36; y < canvas.height; y += 36) {
+    ctx.beginPath();
+    ctx.moveTo(0, y + 0.5);
+    ctx.lineTo(canvas.width, y + 0.5);
+    ctx.stroke();
+  }
+  for (let i = 0; i < 420; i++) {
+    const x = rand() * canvas.width;
+    const y = rand() * canvas.height;
+    const len = 10 + rand() * 34;
+    const ang = rand() * Math.PI * 2;
+    ctx.beginPath();
+    ctx.moveTo(x, y);
+    ctx.quadraticCurveTo(
+      x + Math.cos(ang + 0.35) * len * 0.5,
+      y + Math.sin(ang + 0.35) * len * 0.5,
+      x + Math.cos(ang) * len,
+      y + Math.sin(ang) * len
+    );
+    ctx.stroke();
+  }
+  ctx.restore();
+}
+
+function resizeCanvas() {
+  const rect = frame.getBoundingClientRect();
+  const dpr = Math.max(1, Math.min(2, window.devicePixelRatio || 1));
+  canvas.width = Math.max(300, Math.floor(rect.width * dpr));
+  canvas.height = Math.max(360, Math.floor(rect.height * dpr));
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  // Adjust logical drawing dimensions
+  canvas._lw = rect.width;
+  canvas._lh = rect.height;
+  drawWashiBackground();
+}
+
+function activeDrawColor() {
+  const p = PENCILS[state.selectedIdx];
+  const prof = PROFILES[state.viewProfileIdx];
+  return rgbToHex(projectRgb(hexToRgb(p.hex), prof));
+}
+
+function stampHexagon(cx, cy, r, color, alpha) {
+  ctx.save();
+  ctx.strokeStyle = color;
+  ctx.fillStyle = color;
+  ctx.globalAlpha = alpha * 0.16;
+  ctx.beginPath();
+  for (let k = 0; k < 6; k++) {
+    const a = (Math.PI / 3) * k + Math.PI / 6;
+    const px = cx + r * Math.cos(a);
+    const py = cy + r * Math.sin(a);
+    if (k === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+  }
+  ctx.closePath();
+  ctx.fill();
+  ctx.globalAlpha = alpha;
+  ctx.lineWidth = 1.4;
+  ctx.stroke();
+  ctx.restore();
+}
+
+let drawing = false;
+let lastPt = null;
+let stepCounter = 0;
+
+function getPos(e) {
+  const r = canvas.getBoundingClientRect();
+  return { x: e.clientX - r.left, y: e.clientY - r.top, t: performance.now() };
+}
+
+function renderBrushSegment(p0, p1) {
+  const col = activeDrawColor();
+  const dx = p1.x - p0.x;
+  const dy = p1.y - p0.y;
+  const dist = Math.hypot(dx, dy);
+  const dt = Math.max(1, p1.t - p0.t);
+  const speed = dist / dt; // px / ms
+
+  if (state.brush === "shodo") {
+    // Inverse-speed bristle tapering + dry-brush kasure filaments (Q16.16-inspired)
+    const taper = Math.max(2.2, Math.min(state.size * 1.35, (state.size * 1.35) / (1 + speed * 0.85)));
+    const filaments = 5;
+    for (let f = 0; f < filaments; f++) {
+      const off = ((f / (filaments - 1)) - 0.5) * taper * 0.72;
+      const nx = dist > 0.01 ? (-dy / dist) * off : 0;
+      const ny = dist > 0.01 ? (dx / dist) * off : 0;
+      const kasureSkip = speed > 0.9 && ((stepCounter + f) % 3 === 0);
+      if (kasureSkip) continue;
+      ctx.save();
+      ctx.strokeStyle = col;
+      ctx.globalAlpha = state.pressure * (f === 2 ? 0.95 : 0.58);
+      ctx.lineCap = "round";
+      ctx.lineWidth = Math.max(1.1, taper / 2.6);
+      ctx.beginPath();
+      ctx.moveTo(p0.x + nx, p0.y + ny);
+      ctx.lineTo(p1.x + nx, p1.y + ny);
+      ctx.stroke();
+      ctx.restore();
+    }
+  } else if (state.brush === "honeycomb") {
+    // Tessellation Bees axial hexagonal snapping
+    const R = Math.max(10, state.size * 1.15);
+    const q = Math.round(((Math.sqrt(3) / 3) * p1.x - (1 / 3) * p1.y) / R);
+    const r = Math.round(((2 / 3) * p1.y) / R);
+    const cx = R * Math.sqrt(3) * (q + r / 2);
+    const cy = R * 1.5 * r;
+    stampHexagon(cx, cy, R * 0.94, col, state.pressure);
+  } else if (state.brush === "mandala") {
+    // 8-fold radial symmetry around canvas center
+    const cx = (canvas._lw || 600) / 2;
+    const cy = (canvas._lh || 480) / 2;
+    const a0 = Math.atan2(p0.y - cy, p0.x - cx);
+    const r0 = Math.hypot(p0.x - cx, p0.y - cy);
+    const a1 = Math.atan2(p1.y - cy, p1.x - cx);
+    const r1 = Math.hypot(p1.x - cx, p1.y - cy);
+    const folds = 8;
+    ctx.save();
+    ctx.strokeStyle = col;
+    ctx.globalAlpha = state.pressure;
+    ctx.lineWidth = Math.max(1.5, state.size * 0.35);
+    ctx.lineCap = "round";
+    for (let k = 0; k < folds; k++) {
+      const rot = (k * Math.PI * 2) / folds;
+      ctx.beginPath();
+      ctx.moveTo(cx + r0 * Math.cos(a0 + rot), cy + r0 * Math.sin(a0 + rot));
+      ctx.lineTo(cx + r1 * Math.cos(a1 + rot), cy + r1 * Math.sin(a1 + rot));
+      ctx.stroke();
+    }
+    ctx.restore();
+  } else if (state.brush === "spiral") {
+    // Meadow Spiral parallel-transport ribbon
+    const theta = stepCounter * 0.32;
+    const rad = state.size * 0.65;
+    const sx0 = p0.x + Math.cos(theta - 0.32) * rad;
+    const sy0 = p0.y + Math.sin(theta - 0.32) * rad;
+    const sx1 = p1.x + Math.cos(theta) * rad;
+    const sy1 = p1.y + Math.sin(theta) * rad;
+    ctx.save();
+    ctx.strokeStyle = col;
+    ctx.globalAlpha = state.pressure * 0.85;
+    ctx.lineWidth = Math.max(1.4, state.size * 0.28);
+    ctx.beginPath();
+    ctx.moveTo(sx0, sy0);
+    ctx.lineTo(sx1, sy1);
+    ctx.stroke();
+    ctx.restore();
+  } else if (state.brush === "saddle") {
+    // Hyperbolic Hill Saddle dual conjugate arcs (x^2 - y^2 curvature)
+    const cx = (canvas._lw || 600) / 2;
+    const cy = (canvas._lh || 480) / 2;
+    const ux = (p1.x - cx) / Math.max(1, cx);
+    const uy = (p1.y - cy) / Math.max(1, cy);
+    const warp = (ux * ux - uy * uy) * state.size * 1.4;
+    ctx.save();
+    ctx.strokeStyle = col;
+    ctx.globalAlpha = state.pressure * 0.85;
+    ctx.lineWidth = Math.max(1.5, state.size * 0.32);
+    ctx.beginPath();
+    ctx.moveTo(p0.x, p0.y + warp * 0.5);
+    ctx.lineTo(p1.x, p1.y + warp);
+    ctx.moveTo(p0.x - warp * 0.5, p0.y);
+    ctx.lineTo(p1.x - warp, p1.y);
+    ctx.stroke();
+    ctx.restore();
+  }
+  stepCounter++;
+}
+
+canvas.addEventListener("pointerdown", (e) => {
+  canvas.setPointerCapture(e.pointerId);
+  drawing = true;
+  lastPt = getPos(e);
+  renderBrushSegment(lastPt, { x: lastPt.x + 0.4, y: lastPt.y + 0.4, t: lastPt.t + 16 });
+  const p = PENCILS[state.selectedIdx];
+  state.strokeLog.push({ slot: p.slot, hex: p.hex, brush: state.brush, ground: state.groundKey });
+});
+canvas.addEventListener("pointermove", (e) => {
+  if (!drawing) return;
+  const pt = getPos(e);
+  renderBrushSegment(lastPt, pt);
+  lastPt = pt;
+});
+canvas.addEventListener("pointerup", () => { drawing = false; lastPt = null; });
+canvas.addEventListener("pointercancel", () => { drawing = false; lastPt = null; });
+
+function renderPaletteAndAudit() {
+  const bg = GROUNDS[state.groundKey].hex;
+  const grid = document.getElementById("palette-grid");
+  grid.innerHTML = "";
+  PENCILS.forEach((p, idx) => {
+    const audit = auditPencil(p.hex, bg);
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "swatch-btn" + (idx === state.selectedIdx ? " active" : "");
+    btn.innerHTML = `
+      <span class="swatch-chip" style="background:${p.hex};"></span>
+      <span class="swatch-meta">
+        <span class="swatch-label">${p.slot}. ${p.label}</span>
+        <span class="swatch-sub">${p.hex} · min ${audit.minRatio.toFixed(2)}:1</span>
+      </span>
+      <span class="badge ${audit.passAll ? "badge-pass" : "badge-fail"}">
+        ${audit.passAll ? "AAA OK" : "NOT AAA"}
+      </span>
+    `;
+    btn.addEventListener("click", () => {
+      state.selectedIdx = idx;
+      playPentatonicChime(idx, audit.passAll);
+      renderPaletteAndAudit();
+    });
+    grid.appendChild(btn);
+  });
+
+  const active = PENCILS[state.selectedIdx];
+  const audit = auditPencil(active.hex, bg);
+  document.getElementById("active-readout").innerHTML =
+    `<strong>Slot ${active.slot}</strong> · ${active.label} (<code>${active.hex}</code>) · <code>unlisted_assortment</code>`;
+  document.getElementById("parity-banner").innerHTML =
+    `Min 4-profile contrast on <strong>${GROUNDS[state.groundKey].name}</strong>: <code>${audit.minRatio.toFixed(2)}:1</code> (${audit.passAll ? "AAA PASS" : "NOT AAA"})`;
+
+  const tbody = document.querySelector("#audit-table tbody");
+  tbody.innerHTML = audit.results.map(r => `
+    <tr>
+      <td>${r.key}</td>
+      <td>${r.fgHex}</td>
+      <td>${r.ratio.toFixed(2)}:1</td>
+      <td>${r.passAAA ? "PASS" : "FAIL"}</td>
+    </tr>
+  `).join("");
+}
+
+document.querySelectorAll("#ground-buttons button").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#ground-buttons button").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    state.groundKey = btn.dataset.ground;
+    drawWashiBackground();
+    renderPaletteAndAudit();
+  });
+});
+
+document.querySelectorAll("#brush-buttons button").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#brush-buttons button").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    state.brush = btn.dataset.brush;
+  });
+});
+
+document.getElementById("brush-size").addEventListener("input", (e) => {
+  state.size = Number(e.target.value);
+  document.getElementById("size-val").textContent = `${state.size} px`;
+});
+document.getElementById("brush-pressure").addEventListener("input", (e) => {
+  state.pressure = Number(e.target.value);
+  document.getElementById("pressure-val").textContent = state.pressure.toFixed(2);
+});
+document.getElementById("audio-toggle").addEventListener("click", (e) => {
+  state.soundOn = !state.soundOn;
+  e.target.textContent = state.soundOn ? "Sound: On (Yo Pentatonic)" : "Sound: Muted (Yo Pentatonic)";
+  if (state.soundOn) {
+    const active = PENCILS[state.selectedIdx];
+    playPentatonicChime(state.selectedIdx, auditPencil(active.hex, GROUNDS[state.groundKey].hex).passAll);
+  }
+});
+document.getElementById("view-profile-btn").addEventListener("click", (e) => {
+  state.viewProfileIdx = (state.viewProfileIdx + 1) % PROFILES.length;
+  e.target.textContent = `View: ${PROFILES[state.viewProfileIdx].key}`;
+  drawWashiBackground();
+});
+document.getElementById("clear-btn").addEventListener("click", () => {
+  state.strokeLog = [];
+  drawWashiBackground();
+});
+document.getElementById("export-btn").addEventListener("click", async () => {
+  const bg = GROUNDS[state.groundKey].hex;
+  const lines = PENCILS.map(p => {
+    const a = auditPencil(p.hex, bg);
+    return JSON.stringify({
+      bic_official_name: "unlisted_assortment",
+      ground: state.groundKey,
+      ground_hex: bg,
+      hex_guesstimate: p.hex,
+      min_four_profile_ratio: a.minRatio,
+      slot: p.slot,
+      status: "glossy_photo_guesstimate",
+      user_label: p.label,
+      wcag_aaa_all_profiles: a.passAll
+    });
+  }).join("
+");
+  const bytes = new TextEncoder().encode(lines);
+  const digest = await crypto.subtle.digest("SHA-256", bytes);
+  const hexHash = Array.from(new Uint8Array(digest)).map(b => b.toString(16).padStart(2, "0")).join("");
+  document.getElementById("receipt-box").textContent = `SHA-256 receipt (${state.groundKey}): ${hexHash}`;
+});
+
+window.addEventListener("resize", resizeCanvas);
+renderPaletteAndAudit();
+resizeCanvas();
+</script>
+</body>
+</html>
