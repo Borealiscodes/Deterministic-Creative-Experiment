@@ -22,6 +22,19 @@ A funny human slip on lined paper—counting `10`, skipping `11`, writing `12. B
 * **Archival & field-note provenance:** Physical sketchbooks, museum catalogs, zine editions, and witness logs routinely have skipped numbers, inserted leaves, and out-of-order annotations. Self-describing JSONL records survive filtering, subsetting, and withdrawal without rewriting historical IDs.
 * **Research trajectories:** The same split opens practical follow-ups in human-in-the-loop dataset curation (separating source keys from model-facing tensor indices), accessible multimodal authoring tools (pairing visual swatch contrast checks with audio feedback), and verifiable creative provenance (binding physical studio artifacts to deterministic SHA-256 receipts without normalizing away how a person actually worked).
 
+---
+
+## 🕊️ What `v6.0`–`v6.1` Add: Witness Literature, Measurement Gates & Dignity
+
+This repository jokes about "uncreative slop" on the surface, but the underlying principle is serious: **anything that helps survivors tell a story with dignity or explore safely is not slop.** Running formal provenance and contrast checks on twelve unlabeled colored pencils is a low-stakes sandbox for rules that carry real weight in witness documentation and trauma-informed tools:
+
+* **Preserving gaps instead of smoothing them away (`slot 11`):** Field notes, intake logs, and survivor accounts often have skipped numbers, pauses, or missing entries. Keeping explicit sparse identifiers (`{1..10, 12, 13}`) prevents ingestion scripts from silently shifting references and misattributing one entry to another.
+* **Refusing to invent official categories (`unlisted_assortment`):** Where a source or manufacturer provides no label, recording the absence explicitly keeps `UNESTABLISHED` and `CONFLICT_UNRESOLVED` distinct from verified fact instead of backfilling plausible guesses.
+* **Keeping raw photographs and raw notes in the primary register (`v6.1`):** Both a witness's tentative description (`"orange?"`, `"Indigo ?"`, `"lavender purplish?"`) and the untouched photograph file itself stand as primary source evidence (`register: "primary"`, `derived_from: []`). Only the uncalibrated inversion—sampling RGB pixels off glossy barrels under unknown lighting and treating `hex_guesstimate` as intrinsic pigment—belongs in background $\mathsf{K}$ as a linked derived record.
+* **Separating integrity digests from truth:** A matching SHA-256 hash proves that recorded bytes were not altered after intake; it certifies chain of custody, never completeness or factual truth.
+* **Measurement gates and research trajectories (`v0.2.2` & Tracks A–D):** Before training or quantizing small routing models, a zero-training Phase 2.2 check locks integer milli-point math (`FP_OPS = 0`), cyclic slot rotations, spine filtering (`register == "primary"`), and explicit sample-power disclosures (`n = 8` is a deterministic smoke test, whereas resolving a `50` milli-point margin at $\delta = 0.05, \eta = 0.05$ requires `k = 3,506` independent items per arm). That separates cheap, testable steps (Track A cascade, Track B slot-permuted SFT on fresh splits, conditional Track C PTQ) from compute-heavy ternary QAT (Track D) until fused SIMD kernels exist.
+
+---
 ## 🗂️ Codebase Layout
 
 * `index.html` — Single-file **Tropicolors × Washi Parity Studio**: ruled *washi* canvas (`Washi Daylight #FAF8F5`, `Nocturnal #0B0D12`, `Monochrome #121212`), visual swatch buttons with live `AAA OK` / `NOT AAA` markers, muteable *Yo*-scale pentatonic tap chimes, five brushes (`Shodō Kasure`, `Honeycomb`, `Mandala Ripple`, `Meadow Spiral`, `Hyperbolic Saddle`), and SHA-256 JSONL receipt export.
