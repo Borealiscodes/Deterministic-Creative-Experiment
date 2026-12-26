@@ -3,6 +3,8 @@
 > **Archival & Provenance Disclaimer (Unmodified Primary Record):**  
 > This preprint is preserved verbatim as a primary provenance artifact (`Record != Admit != Commit`). In Turn 1, the AI drafting system defaulted to the impersonal pronoun *"it"* when formalizing the human observer/artist (**Borealis Serenity Hedling**, `They / Them`) and overlooked the mounted CCTV surveillance camera in the $90^\circ$-rotated street photograph. Rather than silently editing out these errors, this text is retained unmodified to document how unguarded language-vision models reproduce dehumanizing abstraction and miss safety-critical surveillance cues. For the corrected, witness-centered analysis enforcing strict person-first attribution and surveillance saliency gates (`G1`–`G4`), see the companion revision: *Witness Dignity, Surveillance Saliency, and Selective Abstraction Across Orthogonal Views*.
 
+https://github.com/Borealiscodes/Trauma-Informed-Systems-Design/tree/main/Art-Difficulties 
+
 ## Turn 1: Problem Formulation & Multi-View Observational Bundle
 
 ### 1.1 Introduction & Motivation
