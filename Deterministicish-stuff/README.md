@@ -14,7 +14,7 @@ Modern generative tools can conjure a visually seductive mandala in seconds, yet
 
 ---
 
-## I. Turn : Stochastic Genesis vs. Deterministic Invariance
+## I. : Stochastic Genesis vs. Deterministic Invariance
 
 ### 1.1 The Illusion of Effortless Form
 Every creative coding project begins with an image in the mind—or, in the contemporary studio, a latent-space sketch summoned by a diffusion model. In the first turn of constructing `starlight-navarasa`, a single prompt produced an immediately compelling visual prototype: an eight-petaled lotus mandala rendered on midnight slate, anchoring eight jewel-toned pool balls around a central white-and-gold 9-ball, annotated in crisp Devanagari and IAST transliteration (*Śṛṅgāra* through *Śānta*).
