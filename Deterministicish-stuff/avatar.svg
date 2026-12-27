@@ -1,0 +1,132 @@
+<svg xmlns="http://w3.org" viewBox="0 0 800 800" width="800" height="800" role="img" aria-labelledby="mandala-title mandala-desc">
+  <title id="mandala-title">Starlight Navarasa — Q16.16 8D Lotus &amp; 9-Ball Mandala</title>
+  <desc id="mandala-desc">WCAG-AAA high-contrast 8-dimensional lotus mandala mapping the nine classical Rasas onto pool balls 1 through 8 around a central 9-ball Shanta equilibrium core.</desc>
+  <rect width="800" height="800" fill="#0A0E17"/>
+  <g id="lotus-petals" fill="none">
+    <polygon points="452.734,527.311 541.994,623.747 515.609,679.104 457.808,658.618" stroke="#FFD166" stroke-width="1.6"/>
+    <polygon points="400.000,537.800 445.561,661.054 400.000,702.100 354.439,661.054" stroke="#FFD166" stroke-width="1.6"/>
+    <polygon points="347.266,527.311 342.192,658.618 284.391,679.104 258.006,623.747" stroke="#FFD166" stroke-width="1.6"/>
+    <polygon points="302.561,497.439 247.624,616.810 186.383,613.617 183.190,552.376" stroke="#FFD166" stroke-width="1.6"/>
+    <polygon points="272.689,452.734 176.253,541.994 120.896,515.609 141.382,457.808" stroke="#FFD166" stroke-width="1.6"/>
+    <polygon points="262.200,400.000 138.946,445.561 97.900,400.000 138.946,354.439" stroke="#FFD166" stroke-width="1.6"/>
+    <polygon points="272.689,347.266 141.382,342.192 120.896,284.391 176.253,258.006" stroke="#FFD166" stroke-width="1.6"/>
+    <polygon points="302.561,302.561 183.190,247.624 186.383,186.383 247.624,183.190" stroke="#FFD166" stroke-width="1.6"/>
+    <polygon points="347.266,272.689 258.006,176.253 284.391,120.896 342.192,141.382" stroke="#FFD166" stroke-width="1.6"/>
+    <polygon points="400.000,262.200 354.439,138.946 400.000,97.900 445.561,138.946" stroke="#FFD166" stroke-width="1.6"/>
+    <polygon points="452.734,272.689 457.808,141.382 515.609,120.896 541.994,176.253" stroke="#FFD166" stroke-width="1.6"/>
+    <polygon points="497.439,302.561 552.376,183.190 613.617,186.383 616.810,247.624" stroke="#FFD166" stroke-width="1.6"/>
+    <polygon points="527.311,347.266 623.747,258.006 679.104,284.391 658.618,342.192" stroke="#FFD166" stroke-width="1.6"/>
+    <polygon points="537.800,400.000 661.054,354.439 702.100,400.000 661.054,445.561" stroke="#FFD166" stroke-width="1.6"/>
+    <polygon points="527.311,452.734 658.618,457.808 679.104,515.609 623.747,541.994" stroke="#FFD166" stroke-width="1.6"/>
+    <polygon points="497.439,497.439 616.810,552.376 613.617,613.617 552.376,616.810" stroke="#FFD166" stroke-width="1.6"/>
+    <polygon points="479.055,479.055 594.538,491.543 573.312,573.312 491.543,594.538" stroke="#48CAE4" stroke-width="1.6"/>
+    <polygon points="400.000,511.800 472.829,602.289 400.000,645.100 327.171,602.289" stroke="#48CAE4" stroke-width="1.6"/>
+    <polygon points="320.945,479.055 308.457,594.538 226.688,573.312 205.462,491.543" stroke="#48CAE4" stroke-width="1.6"/>
+    <polygon points="288.200,400.000 197.711,472.829 154.900,400.000 197.711,327.171" stroke="#48CAE4" stroke-width="1.6"/>
+    <polygon points="320.945,320.945 205.462,308.457 226.688,226.688 308.457,205.462" stroke="#48CAE4" stroke-width="1.6"/>
+    <polygon points="400.000,288.200 327.171,197.711 400.000,154.900 472.829,197.711" stroke="#48CAE4" stroke-width="1.6"/>
+    <polygon points="479.055,320.945 491.543,205.462 573.312,226.688 594.538,308.457" stroke="#48CAE4" stroke-width="1.6"/>
+    <polygon points="511.800,400.000 602.289,327.171 645.100,400.000 602.289,472.829" stroke="#48CAE4" stroke-width="1.6"/>
+    <polygon points="479.269,432.834 564.817,407.773 573.782,471.983 522.039,511.047" stroke="#FFD166" stroke-width="2.2"/>
+    <polygon points="432.834,479.269 511.047,522.039 471.983,573.782 407.773,564.817" stroke="#FFD166" stroke-width="2.2"/>
+    <polygon points="367.166,479.269 392.227,564.817 328.017,573.782 288.953,522.039" stroke="#FFD166" stroke-width="2.2"/>
+    <polygon points="320.731,432.834 277.961,511.047 226.218,471.983 235.183,407.773" stroke="#FFD166" stroke-width="2.2"/>
+    <polygon points="320.731,367.166 235.183,392.227 226.218,328.017 277.961,288.953" stroke="#FFD166" stroke-width="2.2"/>
+    <polygon points="367.166,320.731 288.953,277.961 328.017,226.218 392.227,235.183" stroke="#FFD166" stroke-width="2.2"/>
+    <polygon points="432.834,320.731 407.773,235.183 471.983,226.218 511.047,277.961" stroke="#FFD166" stroke-width="2.2"/>
+    <polygon points="479.269,367.166 522.039,288.953 573.782,328.017 564.817,392.227" stroke="#FFD166" stroke-width="2.2"/>
+  </g>
+  <circle cx="400.000" cy="400.000" r="252.000" fill="none" stroke="#E2E8F0" stroke-width="2"/>
+  <g id="octagram-chords" stroke="#FFD166" stroke-opacity="0.6" stroke-width="1.5">
+    <line x1="400.000" y1="148.000" x2="578.191" y2="578.191"/>
+    <line x1="578.191" y1="221.809" x2="400.000" y2="652.000"/>
+    <line x1="652.000" y1="400.000" x2="221.809" y2="578.191"/>
+    <line x1="578.191" y1="578.191" x2="148.000" y2="400.000"/>
+    <line x1="400.000" y1="652.000" x2="221.809" y2="221.809"/>
+    <line x1="221.809" y1="578.191" x2="400.000" y2="148.000"/>
+    <line x1="148.000" y1="400.000" x2="578.191" y2="221.809"/>
+    <line x1="221.809" y1="221.809" x2="652.000" y2="400.000"/>
+  </g>
+  <g id="rasa-ball-1" aria-label="Ball 1: Śṛṅgāra (शृङ्गार)">
+    <defs><clipPath id="ball-clip-1"><circle cx="400.000" cy="148.000" r="31.000"/></clipPath></defs>
+    <circle cx="400.000" cy="148.000" r="31.000" fill="#FF85B3"/>
+    <circle cx="400.000" cy="148.000" r="31.000" fill="none" stroke="#E2E8F0" stroke-width="2.5"/>
+    <circle cx="400.000" cy="148.000" r="13.640" fill="#FFFFFF"/>
+    <text x="400.000" y="149.000" fill="#000000" font-family="system-ui, sans-serif" font-size="17.050" font-weight="800" text-anchor="middle" dominant-baseline="central">1</text>
+    <rect x="338.800" y="185.000" width="122.400" height="24.000" rx="6" fill="#0A0E17" stroke="#FF85B3" stroke-width="1.75"/>
+    <text x="400.000" y="197.500" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">शृङ्गार • Śṛṅgāra</text>
+  </g>
+  <g id="rasa-ball-2" aria-label="Ball 2: Vīra (वीर)">
+    <defs><clipPath id="ball-clip-2"><circle cx="578.191" cy="221.809" r="31.000"/></clipPath></defs>
+    <circle cx="578.191" cy="221.809" r="31.000" fill="#FFB703"/>
+    <circle cx="578.191" cy="221.809" r="31.000" fill="none" stroke="#E2E8F0" stroke-width="2.5"/>
+    <circle cx="578.191" cy="221.809" r="13.640" fill="#FFFFFF"/>
+    <text x="578.191" y="222.809" fill="#000000" font-family="system-ui, sans-serif" font-size="17.050" font-weight="800" text-anchor="middle" dominant-baseline="central">2</text>
+    <rect x="536.191" y="258.809" width="84.000" height="24.000" rx="6" fill="#0A0E17" stroke="#FFB703" stroke-width="1.75"/>
+    <text x="578.191" y="271.309" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">वीर • Vīra</text>
+  </g>
+  <g id="rasa-ball-3" aria-label="Ball 3: Raudra (रौद्र)">
+    <defs><clipPath id="ball-clip-3"><circle cx="652.000" cy="400.000" r="31.000"/></clipPath></defs>
+    <circle cx="652.000" cy="400.000" r="31.000" fill="#FF758F"/>
+    <circle cx="652.000" cy="400.000" r="31.000" fill="none" stroke="#E2E8F0" stroke-width="2.5"/>
+    <circle cx="652.000" cy="400.000" r="13.640" fill="#FFFFFF"/>
+    <text x="652.000" y="401.000" fill="#000000" font-family="system-ui, sans-serif" font-size="17.050" font-weight="800" text-anchor="middle" dominant-baseline="central">3</text>
+    <rect x="601.600" y="437.000" width="100.800" height="24.000" rx="6" fill="#0A0E17" stroke="#FF758F" stroke-width="1.75"/>
+    <text x="652.000" y="449.500" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">रौद्र • Raudra</text>
+  </g>
+  <g id="rasa-ball-4" aria-label="Ball 4: Adbhuta (अद्भुत)">
+    <defs><clipPath id="ball-clip-4"><circle cx="578.191" cy="578.191" r="31.000"/></clipPath></defs>
+    <circle cx="578.191" cy="578.191" r="31.000" fill="#9D9FFF"/>
+    <circle cx="578.191" cy="578.191" r="31.000" fill="none" stroke="#E2E8F0" stroke-width="2.5"/>
+    <circle cx="578.191" cy="578.191" r="13.640" fill="#FFFFFF"/>
+    <text x="578.191" y="579.191" fill="#000000" font-family="system-ui, sans-serif" font-size="17.050" font-weight="800" text-anchor="middle" dominant-baseline="central">4</text>
+    <rect x="520.591" y="615.191" width="115.200" height="24.000" rx="6" fill="#0A0E17" stroke="#9D9FFF" stroke-width="1.75"/>
+    <text x="578.191" y="627.691" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">अद्भुत • Adbhuta</text>
+  </g>
+  <g id="rasa-ball-5" aria-label="Ball 5: Bībhatsa (बीभत्स)">
+    <defs><clipPath id="ball-clip-5"><circle cx="400.000" cy="652.000" r="31.000"/></clipPath></defs>
+    <circle cx="400.000" cy="652.000" r="31.000" fill="#2EC4B6"/>
+    <circle cx="400.000" cy="652.000" r="31.000" fill="none" stroke="#E2E8F0" stroke-width="2.5"/>
+    <circle cx="400.000" cy="652.000" r="13.640" fill="#FFFFFF"/>
+    <text x="400.000" y="653.000" fill="#000000" font-family="system-ui, sans-serif" font-size="17.050" font-weight="800" text-anchor="middle" dominant-baseline="central">5</text>
+    <rect x="338.800" y="689.000" width="122.400" height="24.000" rx="6" fill="#0A0E17" stroke="#2EC4B6" stroke-width="1.75"/>
+    <text x="400.000" y="701.500" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">बीभत्स • Bībhatsa</text>
+  </g>
+  <g id="rasa-ball-6" aria-label="Ball 6: Bhaya (भय)">
+    <defs><clipPath id="ball-clip-6"><circle cx="221.809" cy="578.191" r="31.000"/></clipPath></defs>
+    <circle cx="221.809" cy="578.191" r="31.000" fill="#C77DFF"/>
+    <circle cx="221.809" cy="578.191" r="31.000" fill="none" stroke="#E2E8F0" stroke-width="2.5"/>
+    <circle cx="221.809" cy="578.191" r="13.640" fill="#FFFFFF"/>
+    <text x="221.809" y="579.191" fill="#000000" font-family="system-ui, sans-serif" font-size="17.050" font-weight="800" text-anchor="middle" dominant-baseline="central">6</text>
+    <rect x="179.809" y="615.191" width="84.000" height="24.000" rx="6" fill="#0A0E17" stroke="#C77DFF" stroke-width="1.75"/>
+    <text x="221.809" y="627.691" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">भय • Bhaya</text>
+  </g>
+  <g id="rasa-ball-7" aria-label="Ball 7: Karuṇa (करुण)">
+    <defs><clipPath id="ball-clip-7"><circle cx="148.000" cy="400.000" r="31.000"/></clipPath></defs>
+    <circle cx="148.000" cy="400.000" r="31.000" fill="#66A3FF"/>
+    <circle cx="148.000" cy="400.000" r="31.000" fill="none" stroke="#E2E8F0" stroke-width="2.5"/>
+    <circle cx="148.000" cy="400.000" r="13.640" fill="#FFFFFF"/>
+    <text x="148.000" y="401.000" fill="#000000" font-family="system-ui, sans-serif" font-size="17.050" font-weight="800" text-anchor="middle" dominant-baseline="central">7</text>
+    <rect x="101.200" y="437.000" width="93.600" height="24.000" rx="6" fill="#0A0E17" stroke="#66A3FF" stroke-width="1.75"/>
+    <text x="148.000" y="449.500" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">करुण • Karuṇa</text>
+  </g>
+  <g id="rasa-ball-8" aria-label="Ball 8: Hāsya (हास्य)">
+    <defs><clipPath id="ball-clip-8"><circle cx="221.809" cy="221.809" r="31.000"/></clipPath></defs>
+    <circle cx="221.809" cy="221.809" r="31.000" fill="#FFD166"/>
+    <circle cx="221.809" cy="221.809" r="31.000" fill="none" stroke="#E2E8F0" stroke-width="2.5"/>
+    <circle cx="221.809" cy="221.809" r="13.640" fill="#FFFFFF"/>
+    <text x="221.809" y="222.809" fill="#000000" font-family="system-ui, sans-serif" font-size="17.050" font-weight="800" text-anchor="middle" dominant-baseline="central">8</text>
+    <rect x="175.009" y="258.809" width="93.600" height="24.000" rx="6" fill="#0A0E17" stroke="#FFD166" stroke-width="1.75"/>
+    <text x="221.809" y="271.309" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">हास्य • Hāsya</text>
+  </g>
+  <g id="rasa-ball-9" aria-label="Ball 9: Śānta (शान्त)">
+    <defs><clipPath id="ball-clip-9"><circle cx="400.000" cy="400.000" r="66.000"/></clipPath></defs>
+    <circle cx="400.000" cy="400.000" r="66.000" fill="#FFFFFF"/>
+    <rect x="334.000" y="363.040" width="132.000" height="73.920" fill="#FFB703" clip-path="url(#ball-clip-9)"/>
+    <circle cx="400.000" cy="400.000" r="66.000" fill="none" stroke="#E2E8F0" stroke-width="2.5"/>
+    <circle cx="400.000" cy="400.000" r="29.040" fill="#FFFFFF"/>
+    <text x="400.000" y="401.000" fill="#000000" font-family="system-ui, sans-serif" font-size="36.300" font-weight="800" text-anchor="middle" dominant-baseline="central">9</text>
+    <rect x="353.200" y="472.000" width="93.600" height="24.000" rx="6" fill="#0A0E17" stroke="#FFB703" stroke-width="1.75"/>
+    <text x="400.000" y="484.500" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="12" font-weight="700" text-anchor="middle" dominant-baseline="central">शान्त • Śānta</text>
+  </g>
+</svg>
