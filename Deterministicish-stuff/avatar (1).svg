@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-labelledby="mandala-title mandala-desc">
+  <title id="mandala-title">Starlight Navarasa — Q16.16 8D Lotus &amp; 9-Ball Mandala</title>
+  <desc id="mandala-desc">WCAG-AAA high-contrast 8-dimensional curved lotus mandala mapping the nine classical Rasas onto pool balls 1 through 8 around a central 9-ball Shanta equilibrium core.</desc>
+  <rect width="800" height="800" fill="#0A0E17"/>
+  <g id="lotus-petals" fill="none">
+    <path d="M 421.070,294.075 Q 374.243,221.933 445.261,172.458 Q 491.939,245.344 421.070,294.075 Z" stroke="#FFD166" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M 460.002,310.201 Q 444.347,225.631 528.892,207.099 Q 544.125,292.301 460.002,310.201 Z" stroke="#FFD166" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M 489.799,339.998 Q 507.699,255.875 592.901,271.108 Q 574.369,355.653 489.799,339.998 Z" stroke="#FFD166" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M 505.925,378.930 Q 554.656,308.061 627.542,354.739 Q 578.067,425.757 505.925,378.930 Z" stroke="#FFD166" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M 505.925,421.070 Q 578.067,374.243 627.542,445.261 Q 554.656,491.939 505.925,421.070 Z" stroke="#FFD166" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M 489.799,460.002 Q 574.369,444.347 592.901,528.892 Q 507.699,544.125 489.799,460.002 Z" stroke="#FFD166" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M 460.002,489.799 Q 544.125,507.699 528.892,592.901 Q 444.347,574.369 460.002,489.799 Z" stroke="#FFD166" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M 421.070,505.925 Q 491.939,554.656 445.261,627.542 Q 374.243,578.067 421.070,505.925 Z" stroke="#FFD166" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M 378.930,505.925 Q 425.757,578.067 354.739,627.542 Q 308.061,554.656 378.930,505.925 Z" stroke="#FFD166" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M 339.998,489.799 Q 355.653,574.369 271.108,592.901 Q 255.875,507.699 339.998,489.799 Z" stroke="#FFD166" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M 310.201,460.002 Q 292.301,544.125 207.099,528.892 Q 225.631,444.347 310.201,460.002 Z" stroke="#FFD166" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M 294.075,421.070 Q 245.344,491.939 172.458,445.261 Q 221.933,374.243 294.075,421.070 Z" stroke="#FFD166" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M 294.075,378.930 Q 221.933,425.757 172.458,354.739 Q 245.344,308.061 294.075,378.930 Z" stroke="#FFD166" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M 310.201,339.998 Q 225.631,355.653 207.099,271.108 Q 292.301,255.875 310.201,339.998 Z" stroke="#FFD166" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M 339.998,310.201 Q 255.875,292.301 271.108,207.099 Q 355.653,225.631 339.998,310.201 Z" stroke="#FFD166" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M 378.930,294.075 Q 308.061,245.344 354.739,172.458 Q 425.757,221.933 378.930,294.075 Z" stroke="#FFD166" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M 400.000,302.000 Q 329.199,257.098 400.000,196.000 Q 470.801,257.098 400.000,302.000 Z" stroke="#48CAE4" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M 469.296,330.704 Q 450.984,248.889 544.250,255.750 Q 551.111,349.016 469.296,330.704 Z" stroke="#48CAE4" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M 498.000,400.000 Q 542.902,329.199 604.000,400.000 Q 542.902,470.801 498.000,400.000 Z" stroke="#48CAE4" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M 469.296,469.296 Q 551.111,450.984 544.250,544.250 Q 450.984,551.111 469.296,469.296 Z" stroke="#48CAE4" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M 400.000,498.000 Q 470.801,542.902 400.000,604.000 Q 329.199,542.902 400.000,498.000 Z" stroke="#48CAE4" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M 330.704,469.296 Q 349.016,551.111 255.750,544.250 Q 248.889,450.984 330.704,469.296 Z" stroke="#48CAE4" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M 302.000,400.000 Q 257.098,470.801 196.000,400.000 Q 257.098,329.199 302.000,400.000 Z" stroke="#48CAE4" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M 330.704,330.704 Q 248.889,349.016 255.750,255.750 Q 349.016,248.889 330.704,330.704 Z" stroke="#48CAE4" stroke-width="2.6" stroke-linejoin="round"/>
+    <path d="M 435.207,315.003 Q 385.426,264.703 464.291,244.788 Q 505.975,314.635 435.207,315.003 Z" stroke="#FFD166" stroke-width="2.8" stroke-linejoin="round"/>
+    <path d="M 484.997,364.793 Q 485.365,294.025 555.212,335.709 Q 535.297,414.574 484.997,364.793 Z" stroke="#FFD166" stroke-width="2.8" stroke-linejoin="round"/>
+    <path d="M 484.997,435.207 Q 535.297,385.426 555.212,464.291 Q 485.365,505.975 484.997,435.207 Z" stroke="#FFD166" stroke-width="2.8" stroke-linejoin="round"/>
+    <path d="M 435.207,484.997 Q 505.975,485.365 464.291,555.212 Q 385.426,535.297 435.207,484.997 Z" stroke="#FFD166" stroke-width="2.8" stroke-linejoin="round"/>
+    <path d="M 364.793,484.997 Q 414.574,535.297 335.709,555.212 Q 294.025,485.365 364.793,484.997 Z" stroke="#FFD166" stroke-width="2.8" stroke-linejoin="round"/>
+    <path d="M 315.003,435.207 Q 314.635,505.975 244.788,464.291 Q 264.703,385.426 315.003,435.207 Z" stroke="#FFD166" stroke-width="2.8" stroke-linejoin="round"/>
+    <path d="M 315.003,364.793 Q 264.703,414.574 244.788,335.709 Q 314.635,294.025 315.003,364.793 Z" stroke="#FFD166" stroke-width="2.8" stroke-linejoin="round"/>
+    <path d="M 364.793,315.003 Q 294.025,314.635 335.709,244.788 Q 414.574,264.703 364.793,315.003 Z" stroke="#FFD166" stroke-width="2.8" stroke-linejoin="round"/>
+  </g>
+  <circle cx="400.000" cy="400.000" r="238.000" fill="none" stroke="#E2E8F0" stroke-width="2.5"/>
+  <g id="octagram-chords" stroke="#48CAE4" stroke-opacity="0.45" stroke-width="2">
+    <line x1="400.000" y1="162.000" x2="568.291" y2="568.291"/>
+    <line x1="568.291" y1="231.709" x2="400.000" y2="638.000"/>
+    <line x1="638.000" y1="400.000" x2="231.709" y2="568.291"/>
+    <line x1="568.291" y1="568.291" x2="162.000" y2="400.000"/>
+    <line x1="400.000" y1="638.000" x2="231.709" y2="231.709"/>
+    <line x1="231.709" y1="568.291" x2="400.000" y2="162.000"/>
+    <line x1="162.000" y1="400.000" x2="568.291" y2="231.709"/>
+    <line x1="231.709" y1="231.709" x2="638.000" y2="400.000"/>
+  </g>
+  <g id="rasa-ball-1" aria-label="Ball 1: Śṛṅgāra (शृङ्गार)">
+    <defs>
+      <clipPath id="ball-clip-1"><circle cx="400.000" cy="162.000" r="33.000"/></clipPath>
+      <radialGradient id="ball-shade-1" cx="35%" cy="30%" r="70%">        <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>        <stop offset="70%" stop-color="#000000" stop-opacity="0.0"/>        <stop offset="100%" stop-color="#000000" stop-opacity="0.28"/>      </radialGradient>
+    </defs>
+    <circle cx="400.000" cy="162.000" r="33.000" fill="#FF85B3"/>
+    <circle cx="400.000" cy="162.000" r="33.000" fill="url(#ball-shade-1)"/>
+    <circle cx="400.000" cy="162.000" r="33.000" fill="none" stroke="#E2E8F0" stroke-width="3"/>
+    <circle cx="400.000" cy="162.000" r="14.850" fill="#FFFFFF"/>
+    <text x="400.000" y="163.000" fill="#000000" font-family="system-ui, -apple-system, sans-serif" font-size="19.008" font-weight="900" text-anchor="middle" dominant-baseline="central">1</text>
+    <text x="400.000" y="85.000" fill="#FFFFFF" font-family="'Noto Sans Devanagari', 'Noto Sans', system-ui, sans-serif" font-size="19" font-weight="800" text-anchor="middle" dominant-baseline="central">शृङ्गार</text>
+    <text x="400.000" y="104.000" fill="#FF85B3" font-family="system-ui, sans-serif" font-size="13" font-weight="700" text-anchor="middle" dominant-baseline="central">Śṛṅgāra</text>
+  </g>
+  <g id="rasa-ball-2" aria-label="Ball 2: Vīra (वीर)">
+    <defs>
+      <clipPath id="ball-clip-2"><circle cx="568.291" cy="231.709" r="33.000"/></clipPath>
+      <radialGradient id="ball-shade-2" cx="35%" cy="30%" r="70%">        <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>        <stop offset="70%" stop-color="#000000" stop-opacity="0.0"/>        <stop offset="100%" stop-color="#000000" stop-opacity="0.28"/>      </radialGradient>
+    </defs>
+    <circle cx="568.291" cy="231.709" r="33.000" fill="#FFB703"/>
+    <circle cx="568.291" cy="231.709" r="33.000" fill="url(#ball-shade-2)"/>
+    <circle cx="568.291" cy="231.709" r="33.000" fill="none" stroke="#E2E8F0" stroke-width="3"/>
+    <circle cx="568.291" cy="231.709" r="14.850" fill="#FFFFFF"/>
+    <text x="568.291" y="232.709" fill="#000000" font-family="system-ui, -apple-system, sans-serif" font-size="19.008" font-weight="900" text-anchor="middle" dominant-baseline="central">2</text>
+    <text x="615.668" y="176.332" fill="#FFFFFF" font-family="'Noto Sans Devanagari', 'Noto Sans', system-ui, sans-serif" font-size="19" font-weight="800" text-anchor="middle" dominant-baseline="central">वीर</text>
+    <text x="615.668" y="195.332" fill="#FFB703" font-family="system-ui, sans-serif" font-size="13" font-weight="700" text-anchor="middle" dominant-baseline="central">Vīra</text>
+  </g>
+  <g id="rasa-ball-3" aria-label="Ball 3: Raudra (रौद्र)">
+    <defs>
+      <clipPath id="ball-clip-3"><circle cx="638.000" cy="400.000" r="33.000"/></clipPath>
+      <radialGradient id="ball-shade-3" cx="35%" cy="30%" r="70%">        <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>        <stop offset="70%" stop-color="#000000" stop-opacity="0.0"/>        <stop offset="100%" stop-color="#000000" stop-opacity="0.28"/>      </radialGradient>
+    </defs>
+    <circle cx="638.000" cy="400.000" r="33.000" fill="#FF758F"/>
+    <circle cx="638.000" cy="400.000" r="33.000" fill="url(#ball-shade-3)"/>
+    <circle cx="638.000" cy="400.000" r="33.000" fill="none" stroke="#E2E8F0" stroke-width="3"/>
+    <circle cx="638.000" cy="400.000" r="14.850" fill="#FFFFFF"/>
+    <text x="638.000" y="401.000" fill="#000000" font-family="system-ui, -apple-system, sans-serif" font-size="19.008" font-weight="900" text-anchor="middle" dominant-baseline="central">3</text>
+    <text x="705.000" y="392.000" fill="#FFFFFF" font-family="'Noto Sans Devanagari', 'Noto Sans', system-ui, sans-serif" font-size="19" font-weight="800" text-anchor="middle" dominant-baseline="central">रौद्र</text>
+    <text x="705.000" y="411.000" fill="#FF758F" font-family="system-ui, sans-serif" font-size="13" font-weight="700" text-anchor="middle" dominant-baseline="central">Raudra</text>
+  </g>
+  <g id="rasa-ball-4" aria-label="Ball 4: Adbhuta (अद्भुत)">
+    <defs>
+      <clipPath id="ball-clip-4"><circle cx="568.291" cy="568.291" r="33.000"/></clipPath>
+      <radialGradient id="ball-shade-4" cx="35%" cy="30%" r="70%">        <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>        <stop offset="70%" stop-color="#000000" stop-opacity="0.0"/>        <stop offset="100%" stop-color="#000000" stop-opacity="0.28"/>      </radialGradient>
+    </defs>
+    <circle cx="568.291" cy="568.291" r="33.000" fill="#9D9FFF"/>
+    <circle cx="568.291" cy="568.291" r="33.000" fill="url(#ball-shade-4)"/>
+    <circle cx="568.291" cy="568.291" r="33.000" fill="none" stroke="#E2E8F0" stroke-width="3"/>
+    <circle cx="568.291" cy="568.291" r="14.850" fill="#FFFFFF"/>
+    <text x="568.291" y="569.291" fill="#000000" font-family="system-ui, -apple-system, sans-serif" font-size="19.008" font-weight="900" text-anchor="middle" dominant-baseline="central">4</text>
+    <text x="615.668" y="607.668" fill="#FFFFFF" font-family="'Noto Sans Devanagari', 'Noto Sans', system-ui, sans-serif" font-size="19" font-weight="800" text-anchor="middle" dominant-baseline="central">अद्भुत</text>
+    <text x="615.668" y="626.668" fill="#9D9FFF" font-family="system-ui, sans-serif" font-size="13" font-weight="700" text-anchor="middle" dominant-baseline="central">Adbhuta</text>
+  </g>
+  <g id="rasa-ball-5" aria-label="Ball 5: Bībhatsa (बीभत्स)">
+    <defs>
+      <clipPath id="ball-clip-5"><circle cx="400.000" cy="638.000" r="33.000"/></clipPath>
+      <radialGradient id="ball-shade-5" cx="35%" cy="30%" r="70%">        <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>        <stop offset="70%" stop-color="#000000" stop-opacity="0.0"/>        <stop offset="100%" stop-color="#000000" stop-opacity="0.28"/>      </radialGradient>
+    </defs>
+    <circle cx="400.000" cy="638.000" r="33.000" fill="#2EC4B6"/>
+    <circle cx="400.000" cy="638.000" r="33.000" fill="url(#ball-shade-5)"/>
+    <circle cx="400.000" cy="638.000" r="33.000" fill="none" stroke="#E2E8F0" stroke-width="3"/>
+    <circle cx="400.000" cy="638.000" r="14.850" fill="#FFFFFF"/>
+    <text x="400.000" y="639.000" fill="#000000" font-family="system-ui, -apple-system, sans-serif" font-size="19.008" font-weight="900" text-anchor="middle" dominant-baseline="central">5</text>
+    <text x="400.000" y="699.000" fill="#FFFFFF" font-family="'Noto Sans Devanagari', 'Noto Sans', system-ui, sans-serif" font-size="19" font-weight="800" text-anchor="middle" dominant-baseline="central">बीभत्स</text>
+    <text x="400.000" y="718.000" fill="#2EC4B6" font-family="system-ui, sans-serif" font-size="13" font-weight="700" text-anchor="middle" dominant-baseline="central">Bībhatsa</text>
+  </g>
+  <g id="rasa-ball-6" aria-label="Ball 6: Bhaya (भय)">
+    <defs>
+      <clipPath id="ball-clip-6"><circle cx="231.709" cy="568.291" r="33.000"/></clipPath>
+      <radialGradient id="ball-shade-6" cx="35%" cy="30%" r="70%">        <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>        <stop offset="70%" stop-color="#000000" stop-opacity="0.0"/>        <stop offset="100%" stop-color="#000000" stop-opacity="0.28"/>      </radialGradient>
+    </defs>
+    <circle cx="231.709" cy="568.291" r="33.000" fill="#C77DFF"/>
+    <circle cx="231.709" cy="568.291" r="33.000" fill="url(#ball-shade-6)"/>
+    <circle cx="231.709" cy="568.291" r="33.000" fill="none" stroke="#E2E8F0" stroke-width="3"/>
+    <circle cx="231.709" cy="568.291" r="14.850" fill="#FFFFFF"/>
+    <text x="231.709" y="569.291" fill="#000000" font-family="system-ui, -apple-system, sans-serif" font-size="19.008" font-weight="900" text-anchor="middle" dominant-baseline="central">6</text>
+    <text x="184.332" y="607.668" fill="#FFFFFF" font-family="'Noto Sans Devanagari', 'Noto Sans', system-ui, sans-serif" font-size="19" font-weight="800" text-anchor="middle" dominant-baseline="central">भय</text>
+    <text x="184.332" y="626.668" fill="#C77DFF" font-family="system-ui, sans-serif" font-size="13" font-weight="700" text-anchor="middle" dominant-baseline="central">Bhaya</text>
+  </g>
+  <g id="rasa-ball-7" aria-label="Ball 7: Karuṇa (करुण)">
+    <defs>
+      <clipPath id="ball-clip-7"><circle cx="162.000" cy="400.000" r="33.000"/></clipPath>
+      <radialGradient id="ball-shade-7" cx="35%" cy="30%" r="70%">        <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>        <stop offset="70%" stop-color="#000000" stop-opacity="0.0"/>        <stop offset="100%" stop-color="#000000" stop-opacity="0.28"/>      </radialGradient>
+    </defs>
+    <circle cx="162.000" cy="400.000" r="33.000" fill="#66A3FF"/>
+    <circle cx="162.000" cy="400.000" r="33.000" fill="url(#ball-shade-7)"/>
+    <circle cx="162.000" cy="400.000" r="33.000" fill="none" stroke="#E2E8F0" stroke-width="3"/>
+    <circle cx="162.000" cy="400.000" r="14.850" fill="#FFFFFF"/>
+    <text x="162.000" y="401.000" fill="#000000" font-family="system-ui, -apple-system, sans-serif" font-size="19.008" font-weight="900" text-anchor="middle" dominant-baseline="central">7</text>
+    <text x="95.000" y="392.000" fill="#FFFFFF" font-family="'Noto Sans Devanagari', 'Noto Sans', system-ui, sans-serif" font-size="19" font-weight="800" text-anchor="middle" dominant-baseline="central">करुण</text>
+    <text x="95.000" y="411.000" fill="#66A3FF" font-family="system-ui, sans-serif" font-size="13" font-weight="700" text-anchor="middle" dominant-baseline="central">Karuṇa</text>
+  </g>
+  <g id="rasa-ball-8" aria-label="Ball 8: Hāsya (हास्य)">
+    <defs>
+      <clipPath id="ball-clip-8"><circle cx="231.709" cy="231.709" r="33.000"/></clipPath>
+      <radialGradient id="ball-shade-8" cx="35%" cy="30%" r="70%">        <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>        <stop offset="70%" stop-color="#000000" stop-opacity="0.0"/>        <stop offset="100%" stop-color="#000000" stop-opacity="0.28"/>      </radialGradient>
+    </defs>
+    <circle cx="231.709" cy="231.709" r="33.000" fill="#FFD166"/>
+    <circle cx="231.709" cy="231.709" r="33.000" fill="url(#ball-shade-8)"/>
+    <circle cx="231.709" cy="231.709" r="33.000" fill="none" stroke="#E2E8F0" stroke-width="3"/>
+    <circle cx="231.709" cy="231.709" r="14.850" fill="#FFFFFF"/>
+    <text x="231.709" y="232.709" fill="#000000" font-family="system-ui, -apple-system, sans-serif" font-size="19.008" font-weight="900" text-anchor="middle" dominant-baseline="central">8</text>
+    <text x="184.332" y="176.332" fill="#FFFFFF" font-family="'Noto Sans Devanagari', 'Noto Sans', system-ui, sans-serif" font-size="19" font-weight="800" text-anchor="middle" dominant-baseline="central">हास्य</text>
+    <text x="184.332" y="195.332" fill="#FFD166" font-family="system-ui, sans-serif" font-size="13" font-weight="700" text-anchor="middle" dominant-baseline="central">Hāsya</text>
+  </g>
+  <g id="rasa-ball-9" aria-label="Ball 9: Śānta (शान्त)">
+    <defs>
+      <clipPath id="ball-clip-9"><circle cx="400.000" cy="400.000" r="84.000"/></clipPath>
+      <radialGradient id="ball-shade-9" cx="35%" cy="30%" r="70%">        <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>        <stop offset="70%" stop-color="#000000" stop-opacity="0.0"/>        <stop offset="100%" stop-color="#000000" stop-opacity="0.28"/>      </radialGradient>
+    </defs>
+    <circle cx="400.000" cy="400.000" r="84.000" fill="#FFFFFF"/>
+    <rect x="316.000" y="352.960" width="168.000" height="94.080" fill="#FFB703" clip-path="url(#ball-clip-9)"/>
+    <circle cx="400.000" cy="400.000" r="84.000" fill="url(#ball-shade-9)"/>
+    <circle cx="400.000" cy="400.000" r="84.000" fill="none" stroke="#E2E8F0" stroke-width="3"/>
+    <circle cx="400.000" cy="400.000" r="37.800" fill="#FFFFFF"/>
+    <text x="400.000" y="401.000" fill="#000000" font-family="system-ui, -apple-system, sans-serif" font-size="48.384" font-weight="900" text-anchor="middle" dominant-baseline="central">9</text>
+    <text x="400.000" y="460.480" fill="#000000" font-family="'Noto Sans Devanagari', 'Noto Sans', system-ui, sans-serif" font-size="16" font-weight="900" text-anchor="middle" dominant-baseline="central">शान्त</text>
+    <text x="400.000" y="475.600" fill="#000000" font-family="system-ui, sans-serif" font-size="11" font-weight="700" text-anchor="middle" dominant-baseline="central">Śānta</text>
+  </g>
+</svg>
