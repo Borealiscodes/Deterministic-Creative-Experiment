@@ -1,6 +1,6 @@
 # 🎨📐 Deterministic-Creative-Experiment
 
-> **🖌️ Live Studio:** [Launch Tropicolors × Washi Parity Studio](https://borealiscodes.github.io/Deterministic-Creative-Experiment/)
+> **🖌️ Live Studio:** click to launch calm HTML5 canvas [Launch Tropicolors × Washi Parity Studio](https://borealiscodes.github.io/Deterministic-Creative-Experiment/)
 
 > *"What happens when you treat drawing like a pipeline"* — spoiler: you end up auditing 12 unlabeled kids' pencils with 3×3 retinal cone matrices before drawing a single stick figure. Yes, I will do some actual drawings soon lol. ✏️
 
