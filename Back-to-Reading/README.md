@@ -29,13 +29,6 @@ Translating lived bodily and psychological trauma, forced removal, physical rest
 
 ---
 
-### 2. The Hidden Cost of Translating Trauma into Statutory Syntax
-Operating at this level demands extreme precision. Every date, docket number, statutory subsection, and treaty obligation (`UNCAT` Articles 12–14, `UNCRPD` Article 13) must be cross-checked so that state actors cannot dismiss a filing on a technicality. 
-
-Yet translating lived bodily and psychological trauma, forced removal, physical restraint, and diagnostic pathologizing—into sterile legal prose extracts a steep physiological price. It forces a survivor to repeatedly re-inhabit the exact events they are trying to heal from, while keeping the nervous system locked in hyper-vigilant threat-monitoring mode. When a sprint like this concludes, the resulting exhaustion is not a sign of fragility; it is the predictable metabolic cost of carrying an entire institutional accountability burden alone from displacement.
-
----
-
 ## Section 2: The Boilerplate Wall & Administrative Attrition
 
 When a high-stakes legal filing leaves the outbox, the immediate institutional reply rarely engages the substance of the harm. Instead, it almost always takes the shape of a standardized intake template—a wall of automated formatting rules designed to bounce the burden of labor back onto the person seeking redress.
